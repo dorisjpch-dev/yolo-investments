@@ -1,0 +1,265 @@
+{
+  "_about": "Tokens del tema oscuro de yolo-investments. Mismos roles que tokens.json. Verificar: python3 ~/.claude/skills/replica-design/contrast.py tokens.dark.json",
+  "color": {
+    "bg": "#12100A",
+    "surface": "#1C1911",
+    "surface-sunken": "#171409",
+    "border": "#3A3420",
+    "border-input": "#948B70",
+    "text": "#FFF8E1",
+    "text-muted": "#CFC6A8",
+    "text-subtle": "#B3AA8C",
+    "accent": "#FBBF24",
+    "on-accent": "#1A1608",
+    "accent-soft": "#3D2E05",
+    "accent-ink": "#FDE68A",
+    "positive": "#4ADE80",
+    "positive-soft": "#14532D",
+    "negative": "#F87171",
+    "negative-soft": "#4A1B1B",
+    "warning": "#FCD34D",
+    "warning-soft": "#3A3008",
+    "danger": "#F87171",
+    "on-danger": "#1A1608",
+    "disabled-bg": "#2A2618",
+    "disabled-text": "#B3AA8C",
+    "overlay": "#000000",
+    "brand-deep": "#F5B700",
+    "on-brand-deep": "#1A1608",
+    "positive-ink": "#BBF7D0",
+    "negative-ink": "#FECACA",
+    "chart-1": "#FBBF24",
+    "chart-2": "#5EEAD4",
+    "chart-3": "#F9A8D4",
+    "chart-4": "#93C5FD",
+    "chart-5": "#D6D3D1"
+  },
+  "pairs": [
+    [
+      "text",
+      "bg"
+    ],
+    [
+      "text",
+      "surface"
+    ],
+    [
+      "text-muted",
+      "bg"
+    ],
+    [
+      "text-muted",
+      "surface"
+    ],
+    [
+      "text-subtle",
+      "bg"
+    ],
+    [
+      "text-subtle",
+      "surface"
+    ],
+    [
+      "on-accent",
+      "accent"
+    ],
+    [
+      "accent",
+      "bg"
+    ],
+    [
+      "accent",
+      "surface"
+    ],
+    [
+      "accent-ink",
+      "accent-soft"
+    ],
+    [
+      "on-brand-deep",
+      "brand-deep"
+    ],
+    [
+      "positive",
+      "bg"
+    ],
+    [
+      "positive",
+      "surface"
+    ],
+    [
+      "positive-ink",
+      "positive-soft"
+    ],
+    [
+      "negative",
+      "bg"
+    ],
+    [
+      "negative",
+      "surface"
+    ],
+    [
+      "negative-ink",
+      "negative-soft"
+    ],
+    [
+      "warning",
+      "warning-soft"
+    ],
+    [
+      "on-danger",
+      "danger"
+    ],
+    [
+      "disabled-text",
+      "disabled-bg"
+    ],
+    [
+      "border-input",
+      "bg",
+      "ui"
+    ],
+    [
+      "accent",
+      "bg",
+      "ui"
+    ],
+    [
+      "chart-1",
+      "bg",
+      "ui"
+    ],
+    [
+      "chart-2",
+      "bg",
+      "ui"
+    ],
+    [
+      "chart-3",
+      "bg",
+      "ui"
+    ],
+    [
+      "chart-4",
+      "bg",
+      "ui"
+    ],
+    [
+      "chart-5",
+      "bg",
+      "ui"
+    ]
+  ],
+  "font": {
+    "sans": "Manrope",
+    "sans-fallback": "System",
+    "mono-numeric": "Manrope (tabular-nums)"
+  },
+  "type": {
+    "caption": {
+      "size": 12,
+      "line": 16,
+      "weight": 500
+    },
+    "label": {
+      "size": 13,
+      "line": 18,
+      "weight": 600
+    },
+    "body-sm": {
+      "size": 14,
+      "line": 20,
+      "weight": 400
+    },
+    "body": {
+      "size": 16,
+      "line": 24,
+      "weight": 400
+    },
+    "title": {
+      "size": 18,
+      "line": 24,
+      "weight": 700
+    },
+    "heading": {
+      "size": 22,
+      "line": 28,
+      "weight": 700
+    },
+    "amount": {
+      "size": 32,
+      "line": 38,
+      "weight": 700
+    },
+    "amount-hero": {
+      "size": 40,
+      "line": 46,
+      "weight": 800
+    }
+  },
+  "space": [
+    0,
+    4,
+    8,
+    12,
+    16,
+    20,
+    24,
+    32,
+    48
+  ],
+  "radius": {
+    "sm": 6,
+    "md": 10,
+    "lg": 16,
+    "pill": 999
+  },
+  "elevation": {
+    "card": {
+      "shadowColor": "#0F1424",
+      "shadowOpacity": 0.06,
+      "shadowRadius": 8,
+      "shadowOffset": {
+        "width": 0,
+        "height": 2
+      },
+      "androidElevation": 1
+    },
+    "sheet": {
+      "shadowColor": "#0F1424",
+      "shadowOpacity": 0.14,
+      "shadowRadius": 24,
+      "shadowOffset": {
+        "width": 0,
+        "height": -6
+      },
+      "androidElevation": 8
+    }
+  },
+  "size": {
+    "control-sm": 36,
+    "control-md": 44,
+    "control-lg": 52,
+    "touch-min": 44,
+    "tabbar": 64,
+    "header": 56,
+    "screen-pad": 16
+  },
+  "motion": {
+    "fast": 120,
+    "base": 220,
+    "slow": 360,
+    "ease": [
+      0.2,
+      0.8,
+      0.2,
+      1
+    ],
+    "spring": {
+      "damping": 18,
+      "stiffness": 220,
+      "mass": 1
+    }
+  }
+}
