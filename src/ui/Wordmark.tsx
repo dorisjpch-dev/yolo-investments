@@ -15,7 +15,7 @@ export function Wordmark({ size = 72, withText = true }: { size?: number; withTe
       </Svg>
       {withText ? (
         <Text variant="amountHero" style={{ color: lightColors.onBrandDeep, letterSpacing: -1 }}>
-          yolo-<br/>investments
+          yolo-{'\n'}investments
         </Text>
       ) : null}
     </View>
